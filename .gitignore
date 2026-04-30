@@ -1,4 +1,6 @@
 venv2/
+venv/
+node_modules/
 __pycache__/
 *.pyc
 instance/
